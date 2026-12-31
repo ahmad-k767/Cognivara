@@ -6,13 +6,13 @@ const industries = [
   {
     name: "Restaurant",
     description: "Menu questions, customer support, orders and reservations.",
-    image: "https://images/industries/restaurant.jpg",
+    image: "images/industries/restaurant.jpg",
     number: "01",
   },
   {
     name: "Barbershop",
     description: "Service information, opening hours and appointment requests.",
-    image: "https://images/industries/barbershop.jpg",
+    image: "images/industries/barbershop.jpg",
     number: "02",
   },
   {
@@ -24,13 +24,13 @@ const industries = [
   {
     name: "Healthcare Clinics",
     description: "Clinic information and appointment support.",
-    image: "https://images/industries/clinic.jpg",
+    image: "images/industries/clinic.jpg",
     number: "04",
   },
   {
     name: "E-commerce",
     description: "Product questions, order support and delivery information.",
-    image: "https://images/industries/ecommerce.jpg",
+    image: "images/industries/ecommerce.jpg",
     number: "05",
   },
 ];
