@@ -6,31 +6,31 @@ const industries = [
   {
     name: "Restaurant",
     description: "Menu questions, customer support, orders and reservations.",
-    image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900",
+    image: "https://images/industries/restaurant.jpg",
     number: "01",
   },
   {
     name: "Barbershop",
     description: "Service information, opening hours and appointment requests.",
-    image: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=900",
+    image: "https://images/industries/barbershop.jpg",
     number: "02",
   },
   {
     name: "Beauty Salon",
     description: "Beauty services, pricing inquiries and booking assistance.",
-    image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900",
+    image: "images/industries/beauty-salon.jpg",
     number: "03",
   },
   {
     name: "Healthcare Clinics",
     description: "Clinic information and appointment support.",
-    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=900",
+    image: "https://images/industries/clinic.jpg",
     number: "04",
   },
   {
     name: "E-commerce",
     description: "Product questions, order support and delivery information.",
-    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900",
+    image: "https://images/industries/ecommerce.jpg",
     number: "05",
   },
 ];
