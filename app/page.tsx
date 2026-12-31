@@ -68,8 +68,15 @@ export default function Home() {
       {/* Navigation */}
       <nav className="sticky top-0 z-50 border-b border-white/10 bg-[#070a12]/90 backdrop-blur-xl">
         <div className="relative mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-          <a href="#" className="text-2xl font-bold tracking-tight">
-            Cogni<span className="text-cyan-400">vara</span>
+          <a href="#" className="relative block h-12 w-48 shrink-0">
+            <Image
+              src="/brand/cognivara-logo.png"
+              alt="Cognivara AI & Digital Solutions Studio"
+              fill
+              priority
+              sizes="192px"
+              className="object-contain object-left"
+            />
           </a>
 
           <div className="hidden items-center gap-8 text-sm text-gray-300 md:flex">
