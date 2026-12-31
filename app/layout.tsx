@@ -31,6 +31,10 @@ export const metadata: Metadata = {
 
   applicationName: "Cognivara",
 
+  verification: {
+    google: "lZCcpH9cMJQHln0yBK7z1hRsfSpSm6mZNEurDN-F9kY",
+  },
+
   keywords: [
     "Cognivara",
     "AI solutions",
