@@ -37,7 +37,7 @@ Thank you for contacting Cognivara. We'll review your inquiry and get back to yo
   }
 
   const inputStyle =
-    "w-full rounded-xl border border-white/10 bg-[#0D1120] px-4 py-4 text-white outline-none transition placeholder:text-gray-500 focus:border-violet-400";
+    "w-full rounded-xl border border-white/10 bg-[#0D1120] px-4 py-4 text-white outline-none transition placeholder:text-gray-300 focus:border-violet-400";
 
   return (
     <section
@@ -71,7 +71,7 @@ Thank you for contacting Cognivara. We'll review your inquiry and get back to yo
                 ✉
               </span>
               <span>
-                <span className="block text-sm text-gray-500">Email</span>
+                <span className="block text-sm text-gray-300">Email</span>
                 <span>{businessEmail}</span>
               </span>
             </a>
@@ -86,7 +86,7 @@ Thank you for contacting Cognivara. We'll review your inquiry and get back to yo
                 ☎
               </span>
               <span>
-                <span className="block text-sm text-gray-500">WhatsApp</span>
+                <span className="block text-sm text-gray-300">WhatsApp</span>
                 <span>+92 315 1390762</span>
               </span>
             </a>
@@ -101,7 +101,7 @@ Thank you for contacting Cognivara. We'll review your inquiry and get back to yo
                 ◎
               </span>
               <span>
-                <span className="block text-sm text-gray-500">Instagram</span>
+                <span className="block text-sm text-gray-300">Instagram</span>
                 <span>@craftyhands247</span>
               </span>
             </a>
@@ -201,7 +201,7 @@ Thank you for contacting Cognivara. We'll review your inquiry and get back to yo
               Send Inquiry via Email ↗
             </button>
 
-            <p className="text-center text-xs leading-6 text-gray-500">
+            <p className="text-center text-xs leading-6 text-gray-300">
               Thank you for contacting Cognivara. We'll review your inquiry
               and get back to you soon.
             </p>

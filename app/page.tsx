@@ -147,7 +147,7 @@ export default function Home() {
             </a>
           </div>
 
-          <p className="mt-10 text-xs leading-6 tracking-[0.15em] text-gray-500">
+          <p className="mt-10 text-xs leading-6 tracking-[0.15em] text-gray-300">
             HUMAN-CENTERED DESIGN / INTELLIGENT TECHNOLOGY / MEANINGFUL IMPACT
           </p>
         </div>
@@ -321,7 +321,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-white/10 px-6 py-10">
-        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-5 text-sm text-gray-500 md:flex-row">
+        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-5 text-sm text-gray-300 md:flex-row">
           <p>© 2026 Cognivara. All rights reserved.</p>
           <p>Intelligent Systems. Exceptional Experiences.</p>
           <a
