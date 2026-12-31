@@ -79,7 +79,7 @@ export default function Home() {
             />
           </a>
 
-          <div className="hidden items-center gap-8 text-sm text-gray-300 md:flex">
+          <div className="hidden items-center gap-8 text-sm text-gray-200 md:flex">
             <a href="#services" className="transition hover:text-cyan-400">Services</a>
             <a href="#about" className="transition hover:text-cyan-400">About</a>
             <a href="#solutions" className="transition hover:text-cyan-400">Solutions</a>
